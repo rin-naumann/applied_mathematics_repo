@@ -65,7 +65,9 @@ Docs: [`QuadSetup_README.md`](Assets/Scripts/QuadSetup_README.md) for the instan
 4. Press Play.
 
 [Portfolio](https://rin-naumann.github.io/)
+
 [CV](https://docs.google.com/document/d/1wZoR5b0HrL1nU-W83DtwZP0yhRJgyEIkQBrHVTJ4zPk/edit?usp=sharing)
+
 [Video](https://drive.google.com/file/d/18Ln-8At8oJLsUzNy4vJZBK0SiSHtXx5W/view?usp=sharing)
 
 
