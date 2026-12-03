@@ -1,4 +1,7 @@
-# DrawnUnity
+[Reference Github Project](https://github.com/ashvacuum/DrawnUnity.git)
+
+# APPLIED MATHEMATICS
+### Finals Activity
 
 Finals Exam for Applied Mathematics — a Unity 6 / URP project. Boxes and quads are drawn procedurally with `Graphics.DrawMeshInstanced` and `Matrix4x4` transforms rather than GameObjects/Colliders, so the math (vertices, winding, TRS matrices, AABB collision) stays visible in code instead of being hidden behind editor components.
 
@@ -60,3 +63,9 @@ Docs: [`QuadSetup_README.md`](Assets/Scripts/QuadSetup_README.md) for the instan
 2. Open `Assets/Scenes/SampleScene.unity`.
 3. Follow the "Quick start" section in whichever doc above matches what you're working on — the gameplay scripts aren't pre-wired into the scene; you add the component and a material yourself (this keeps the setup steps visible instead of hidden in scene data).
 4. Press Play.
+
+[Portfolio](https://rin-naumann.github.io/)
+[CV](https://docs.google.com/document/d/1wZoR5b0HrL1nU-W83DtwZP0yhRJgyEIkQBrHVTJ4zPk/edit?usp=sharing)
+[Video](https://drive.google.com/file/d/18Ln-8At8oJLsUzNy4vJZBK0SiSHtXx5W/view?usp=sharing)
+
+
