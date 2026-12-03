@@ -76,10 +76,8 @@ public class CollisionManager : MonoBehaviour
         }
     }
 
-    public void RemoveCollider(int id)
-    {
-        _colliders.Remove(id);
-    }
+    public void RemoveCollider(int id) => _colliders.Remove(id);
+    public void Clear() => _colliders.Clear();
 
     public void UpdateMatrix(int id, Matrix4x4 matrix)
     {
